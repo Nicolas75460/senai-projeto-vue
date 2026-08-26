@@ -17,3 +17,11 @@
 .signal-item strong { color: var(--coral); font-family: 'Playfair Display', serif; font-size: 31px; font-weight: 500; }
 .signal-item span { color: var(--muted); font-size: 12px; line-height: 1.4; }
 @media (max-width: 760px) { .signal-strip { grid-template-columns: 1fr; gap: 18px; padding-bottom: 65px; } }
+.faq-section { display: grid; grid-template-columns: 1fr 1fr; gap: 90px; padding: 15px 0 90px; border-top: 1px solid var(--line); }
+.faq-heading h2 { margin: 0; }
+.faq-list { border-top: 1px solid var(--ink); }
+.faq-item { border-bottom: 1px solid var(--line); }
+.faq-question { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 20px; padding: 20px 0; border: 0; background: transparent; color: var(--ink); text-align: left; font-size: 14px; font-weight: 600; }
+.faq-question strong { color: var(--coral); font-size: 22px; font-weight: 400; }
+.faq-answer { max-width: 430px; margin: -3px 0 20px; color: var(--muted); font-size: 13px; line-height: 1.65; }
+@media (max-width: 760px) { .faq-section { grid-template-columns: 1fr; gap: 35px; padding: 10px 0 70px; } }
