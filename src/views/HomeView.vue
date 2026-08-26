@@ -38,6 +38,11 @@ const logos = ['Mira', 'Vértice', 'Ateliê 27', 'Orbe']
     </section>
 
     <section class="trust-bar section-shell"><p>Times que escolheram avançar</p><div class="logo-list"><span v-for="logo in logos" :key="logo">{{ logo }}</span></div></section>
+    <section class="signal-strip section-shell" aria-label="Indicadores da Norte">
+      <div class="signal-item"><strong>3x</strong><span>mais clareza nas prioridades</span></div>
+      <div class="signal-item"><strong>+28%</strong><span>de ritmo nas entregas</span></div>
+      <div class="signal-item"><strong>1 só</strong><span>lugar para decidir e agir</span></div>
+    </section>
 
     <section class="intro-section section-shell">
       <div class="section-heading"><p class="eyebrow"><span class="eyebrow-line"></span> O que muda</p><h2>Menos esforço para<br><em>chegar mais longe.</em></h2></div>
